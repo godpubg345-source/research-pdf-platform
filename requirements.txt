@@ -1,0 +1,8 @@
+langchain==0.1.0
+langchain-groq==0.0.1
+langchain-community==0.0.10
+chromadb==0.4.22
+pypdf==3.17.4
+python-dotenv==1.0.0
+streamlit==1.29.0
+sentence-transformers==2.2.2
